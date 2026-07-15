@@ -8,8 +8,8 @@ import joblib
 import numpy as np
 import pandas as pd
 
-ATTR_DIR = "notebooks/attribution_outputs"
-FCST_DIR = "notebooks/forecasting_outputs"
+ATTR_DIR = "01_source_attribution/attribution_outputs"
+FCST_DIR = "02_aqi_forecasting/forecasting_outputs"
 
 # ---------- Load all artifacts once at import time ----------
 nmf_model = joblib.load(os.path.join(ATTR_DIR, "models", "nmf_model.pkl"))

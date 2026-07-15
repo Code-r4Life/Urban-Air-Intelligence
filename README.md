@@ -288,13 +288,16 @@ This project attempts to answer three.
 # 📂 Repository Structure
 
 ```text
-├── notebooks/
-│   ├── 01_source_attribution_nmf.ipynb      # Pollution source attribution using NMF and fire-aware biomass estimation
-│   ├── 02_forecasting_final.ipynb           # PM2.5 forecasting (1h, 24h, 48h) using XGBoost
+├── 01_source_attribution/
 │   ├── attribution_outputs/                 # Saved NMF models, imputers, mappings and attribution artifacts
+│   ├── 01_source_attribution_nmf.ipynb      # Pollution source attribution using NMF and fire-aware biomass estimation
+|
+├── 02_aqi_forecasting/
 │   ├── forecasting_outputs/                 # Saved forecasting models, feature lists and preprocessing artifacts
-│   └── outputs/                             # Batch inference predictions and evaluation outputs
+│   ├── 02_forecasting_final.ipynb           # PM2.5 forecasting (1h, 24h, 48h) using XGBoost
 │
+│   outputs/                                 # Batch inference predictions and evaluation outputs
+|
 ├── preprocessing/
 │   ├── combine_aqi.py
 │   ├── combine_caaqms.py

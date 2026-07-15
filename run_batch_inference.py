@@ -19,7 +19,7 @@ from pipeline import run_pipeline, load_imputer
 TEST_FILE = "data/final_dataset_test.csv"
 STATION = "svspa_campus"
 WINDOW_HOURS = 168
-OUTPUT_DIR = "notebooks/outputs"
+OUTPUT_DIR = "outputs"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
