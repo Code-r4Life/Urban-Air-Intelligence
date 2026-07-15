@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files - these are large and shouldn't go in git
+# (share via Google Drive / a data README instead)
+*.csv
+*.xlsx
+*.xls
+*.nc
+AQI_datasets/
+CAAQMS_datasets/
+VIIRS_datasets/
+data/
+test_data/
+
+# Environment secrets - NEVER commit API keys
+.env
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
