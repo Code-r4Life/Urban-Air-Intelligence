@@ -213,24 +213,24 @@ This project attempts to answer three.
 # 🏗️ Complete System Architecture
 
 ```
-                                        NASA FIRMS
-                                    Satellite Fire Data
-                                            │
-                                            │
-                                            ▼
-                                    Fire Feature Builder
-                                            │
-                                            │
-                CAAQMS Sensors ─────► Final Dataset ◄──── AQI Dataset
-                                            │
-                                            ▼
-                                       Data Cleaning
-                                            │
-                                            ▼
-                                    MissForest Imputation
-                                            │
-                                            ▼
- ─────────────────────────────────────────────────────────────────────────────────────────
+                                              NASA FIRMS
+                                          Satellite Fire Data
+                                                  │
+                                                  │
+                                                  ▼
+                                          Fire Feature Builder
+                                                  │
+                                                  │
+                      CAAQMS Sensors ─────► Final Dataset ◄──── AQI Dataset
+                                                  │
+                                                  ▼
+                                             Data Cleaning
+                                                  │
+                                                  ▼
+                                          MissForest Imputation
+                                                  │
+                                                  ▼
+       ─────────────────────────────────────────────────────────────────────────────────────────
 
                                     Attribution Pipeline
 
