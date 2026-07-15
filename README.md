@@ -213,73 +213,73 @@ This project attempts to answer three.
 # 🏗️ Complete System Architecture
 
 ```
-                                              NASA FIRMS
-                                          Satellite Fire Data
-                                                  │
-                                                  │
-                                                  ▼
-                                          Fire Feature Builder
-                                                  │
-                                                  │
-                      CAAQMS Sensors ─────► Final Dataset ◄──── AQI Dataset
-                                                  │
-                                                  ▼
-                                             Data Cleaning
-                                                  │
-                                                  ▼
-                                          MissForest Imputation
-                                                  │
-                                                  ▼
-       ─────────────────────────────────────────────────────────────────────────────────────────
+                                                NASA FIRMS
+                                            Satellite Fire Data
+                                                    │
+                                                    │
+                                                    ▼
+                                            Fire Feature Builder
+                                                    │
+                                                    │
+                        CAAQMS Sensors ─────► Final Dataset ◄──── AQI Dataset
+                                                    │
+                                                    ▼
+                                               Data Cleaning
+                                                    │
+                                                    ▼
+                                            MissForest Imputation
+                                                    │
+                                                    ▼
+         ─────────────────────────────────────────────────────────────────────────────────────────
 
-                                    Attribution Pipeline
-
-                                        Pollutants
-                                            │
-                                            ▼
-                                    NMF Source Separation
-                                            │
-                                  Automatic Factor Mapping
-                                            │
-                                 Fire Assisted Biomass Split
-                                            │
-                                   Confidence Estimation
-                                            │
-                                            ▼
-                                        Traffic %
-                                       Industrial %
-                                        Biomass %
-                                          VOC %
-
-─────────────────────────────────────────────────────────────────────────────────────────
-
-                                   Forecasting Pipeline
-
-                                    Historical PM2.5
-                                        Weather
-                                     Fire Features
-                                      Lag Features
-                                    Rolling Features
-                                   Temporal Features
-                                            │
-                                            ▼
-                                         XGBoost
-                                            │
-                                            ▼
-                                     PM2.5 Forecasts
-                                         1 Hour
-                                         24 Hour
-                                         48 Hour
-
-─────────────────────────────────────────────────────────────────────────────────────────
-
-                                      Pipeline API
-                                            │
-                                            ▼
-                                   LangGraph Agent (WIP)
-                                            │
-                                            ▼
-                                Natural Language Explanations
+                                            Attribution Pipeline
+        
+                                                Pollutants
+                                                    │
+                                                    ▼
+                                            NMF Source Separation
+                                                    │
+                                          Automatic Factor Mapping
+                                                    │
+                                         Fire Assisted Biomass Split
+                                                    │
+                                           Confidence Estimation
+                                                    │
+                                                    ▼
+                                                Traffic %
+                                               Industrial %
+                                                Biomass %
+                                                  VOC %
+        
+        ─────────────────────────────────────────────────────────────────────────────────────────
+        
+                                           Forecasting Pipeline
+        
+                                            Historical PM2.5
+                                                Weather
+                                             Fire Features
+                                              Lag Features
+                                            Rolling Features
+                                           Temporal Features
+                                                    │
+                                                    ▼
+                                                 XGBoost
+                                                    │
+                                                    ▼
+                                             PM2.5 Forecasts
+                                                 1 Hour
+                                                 24 Hour
+                                                 48 Hour
+        
+        ─────────────────────────────────────────────────────────────────────────────────────────
+        
+                                              Pipeline API
+                                                    │
+                                                    ▼
+                                           LangGraph Agent (WIP)
+                                                    │
+                                                    ▼
+                                        Natural Language Explanations
 ```
 
 ---
