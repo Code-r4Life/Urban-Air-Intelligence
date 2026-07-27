@@ -14,8 +14,11 @@ Predict tomorrow's pollution. Explain today's pollution.
 ![XGBoost](https://img.shields.io/badge/XGBoost-Forecasting-EC6B23?style=flat-square)
 ![NMF](https://img.shields.io/badge/NMF-Source%20Attribution-success?style=flat-square)
 ![NASA FIRMS](https://img.shields.io/badge/NASA-FIRMS-red?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-In%20Progress-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-Production_API-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-blue?style=flat-square)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-Geospatial-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+![Open-Meteo](https://img.shields.io/badge/Open--Meteo-Live_Weather-0095D9?style=flat-square)
+![Status](https://img.shields.io/badge/ML_Pipeline-Completed-success?style=flat-square)
 
 ---
 
@@ -406,12 +409,12 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 | Problem Statement Requirement | Our Solution | Current Status |
 |-------------------------------|--------------|:--------------:|
-| **1. Geospatial Pollution Source Attribution Engine** | Built an explainable pollution source attribution pipeline using **Non-negative Matrix Factorization (NMF)**, meteorological observations, and **NASA VIIRS fire data**. The system estimates contributions from traffic, industrial emissions, biomass burning, and VOC sources while generating confidence scores and interpretable factor mappings. | ✅ Nearly Completed |
+| **1. Geospatial Pollution Source Attribution Engine** | Built an explainable pollution source attribution pipeline using **Non-negative Matrix Factorization (NMF)**, meteorological observations, and **NASA VIIRS fire data**. The system estimates contributions from traffic, industrial emissions, biomass burning, and VOC sources while generating confidence scores and interpretable factor mappings. | ✅ Completed |
 | **2. Hyperlocal Predictive AQI Forecasting Agent** | Developed a **multi-horizon PM2.5 forecasting pipeline** that predicts air quality **1 hour, 24 hours, and 48 hours ahead** using XGBoost, temporal lag features, rolling statistics, meteorological variables, and satellite-derived fire information. | ✅ Completed |
-| **3. Enforcement Intelligence & Prioritisation Agent** | Developing an AI-powered enforcement assistant that correlates pollution forecasts, source attribution, fire activity, and emission hotspots to recommend inspection priorities for environmental agencies. | 🚧 In Progress |
-| **4. Multi-City Comparative Intelligence Dashboard** | Building an interactive dashboard for comparing pollution trends, source attribution, forecasts, and environmental indicators across multiple cities in India. | 🚧 In Progress |
-| **5. Citizen Health Risk Advisory System** | Developing an LLM-powered multilingual advisory system that generates personalized health recommendations based on forecast AQI, dominant pollution sources, and vulnerable population groups. | 🚧 Planned |
-| **LangGraph Multi-Agent Workflow** | Integrating all AI modules into a unified multi-agent architecture using **LangGraph**, enabling autonomous reasoning, forecasting, source attribution, enforcement recommendations, and citizen advisory generation. | 🚧 In Progress |
+| **3. Enforcement Intelligence & Prioritisation Agent** | Developing an AI-powered enforcement assistant that correlates pollution forecasts, source attribution, fire activity, and emission hotspots to recommend inspection priorities for environmental agencies. | ✅ Completed |
+| **4. Multi-City Comparative Intelligence Dashboard** | Building an interactive dashboard for comparing pollution trends, source attribution, forecasts, and environmental indicators across multiple cities in India. | ✅ Completed |
+| **5. Citizen Health Risk Advisory System** | Developing an LLM-powered multilingual advisory system that generates personalized health recommendations based on forecast AQI, dominant pollution sources, and vulnerable population groups. | ✅ Completed |
+| **LangGraph Multi-Agent Workflow** | Integrating all AI modules into a unified multi-agent architecture using **LangGraph**, enabling autonomous reasoning, forecasting, source attribution, enforcement recommendations, and citizen advisory generation. | ✅ Completed |
 | **Real-Time Sensor Integration** | Planned deployment pipeline for ingesting live CAAQMS observations and NASA VIIRS satellite data for continuous end-to-end inference. | 🚧 Planned |
 
 ---
