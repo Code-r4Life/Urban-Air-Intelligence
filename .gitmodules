@@ -1,6 +1,0 @@
-[submodule "Urban-Air-Unified"]
-	path = Urban-Air-Unified
-	url = https://github.com/CyberKnight-cmd/Urban-Air-Unified.git
-[submodule "ETAgent"]
-	path = ETAgent
-	url = https://github.com/Pritam27112004/ETAgent.git
